@@ -1,0 +1,33 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="Embun icon"></p>
+<h1 align="center">Embun</h1>
+<p align="center">Air-conditioning and refrigeration service management.</p>
+
+<p align="center"><img src="assets/screen-1.png" width="820" alt="Schedule board"></p>
+
+> Customers, technicians and business figures are sample data and payment is simulated. The sync server has no login yet.
+
+## Features
+
+- Office board for scheduling technicians
+- Superheat and subcooling diagnosis with refrigerant tables
+- Technician app that works without a signal
+- Units, stock, invoices and a customer page
+
+## Screens
+
+<p align="center">
+<img src="assets/screen-2.png" width="410" alt="Diagnosis">
+<img src="assets/screen-3.png" width="410" alt="Finance">
+</p>
+
+<p align="center">
+<img src="assets/screen-4.png" width="250" alt="Technician app">
+</p>
+
+## Stack
+
+React, Vite, Expo, TypeScript.
+
+## Source
+
+The code is in a private repository.
