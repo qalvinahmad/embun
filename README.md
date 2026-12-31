@@ -6,6 +6,8 @@
 
 > Customers, technicians and business figures are sample data and payment is simulated. The sync server has no login yet.
 
+**[Live demo](https://embun-two.vercel.app)**
+
 ## Features
 
 - Office board for scheduling technicians
