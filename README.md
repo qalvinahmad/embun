@@ -4,21 +4,21 @@
 
 <p align="center"><img src="assets/screen-1.png" width="820" alt="Schedule board"></p>
 
-> Customers, technicians and business figures are sample data and payment is simulated. The sync server has no login yet.
+> Customers, technicians and business figures are sample data and payment is simulated. The sync server has sign-in and roles but no HTTPS yet, and the technician app has not been tested on real phones.
 
 **[Live demo](https://embun-two.vercel.app)**
 
 ## Features
 
 - Office board for scheduling technicians
-- Superheat and subcooling diagnosis with refrigerant tables
+- Superheat and subcooling diagnosis with refrigerant tables, shown on an opened AC unit
 - Technician app that works without a signal
 - Units, stock, invoices and a customer page
 
 ## Screens
 
 <p align="center">
-<img src="assets/screen-2.png" width="410" alt="Diagnosis">
+<img src="assets/screen-2.png" width="410" alt="Job with readings on the opened unit">
 <img src="assets/screen-3.png" width="410" alt="Finance">
 </p>
 
@@ -49,4 +49,4 @@ The code is in a private repository.
 | ![](assets/previews/preview-3.png) | ![](assets/previews/preview-4.png) |
 | ![](assets/previews/preview-5.png) | ![](assets/previews/preview-6.png) |
 
-[Watch the demo video](assets/demo.mp4)
+[Watch the video](assets/demo.mp4)

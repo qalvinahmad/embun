@@ -1,6 +1,6 @@
 # Embun documentation
 
-Embun is air-conditioning and refrigeration service management. It has an office board for scheduling technicians, superheat and subcooling diagnosis with refrigerant tables, a technician app that works without a signal, and units, stock, invoices and a customer page. Customers, technicians and business figures are sample data and payment is simulated. The sync server has no login yet.
+Embun is air-conditioning and refrigeration service management. It has an office board for scheduling technicians, superheat and subcooling diagnosis with refrigerant tables, a technician app that works without a signal, and units, stock, invoices and a customer page. Customers, technicians and business figures are sample data and payment is simulated. The sync server has sign-in and roles but no HTTPS yet, and the technician app has not been tested on real phones.
 
 ## Contents
 
@@ -18,7 +18,7 @@ Embun is air-conditioning and refrigeration service management. It has an office
 ## Features
 
 - Office board for scheduling technicians
-- Superheat and subcooling diagnosis with refrigerant tables
+- Superheat and subcooling diagnosis with refrigerant tables, shown on an opened AC unit
 - Technician app that works without a signal
 - Units, stock, invoices and a customer page
 
